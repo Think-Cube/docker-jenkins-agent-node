@@ -1,4 +1,4 @@
-FROM node:26.15.0-trixie-slim@sha256:d1bc497dd8ceb2b022365a924f667bca16d1cfe64079911ede70f426a8346818 AS node
+FROM node:26.15.1-trixie-slim@sha256:a74d637856659a6f5bb7e8e815a0c9c0be1901711ae0d0279c1e8a53e8d0c27e AS node
 
 FROM jenkins/ssh-agent:9.10.0-jdk21@sha256:a2a7a68fd196a71e861d55498c7392bb098d48653c45c75ca57174230cea0583
 
