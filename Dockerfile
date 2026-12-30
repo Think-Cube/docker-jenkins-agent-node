@@ -1,6 +1,6 @@
 FROM node:26.15.0-trixie-slim@sha256:d1bc497dd8ceb2b022365a924f667bca16d1cfe64079911ede70f426a8346818 AS node
 
-FROM jenkins/ssh-agent:9.10.0-jdk21@sha256:a2a7a68fd196a71e861d55498c7392bb098d48653c45c75ca57174230cea0583
+FROM jenkins/ssh-agent:9.11.0-jdk21@sha256:6e60dfb5955791ce10d735465eea81d75a352cff11133faf18ca44c30752a837
 
 LABEL org.opencontainers.image.title="jenkins-agent-node" \
       org.opencontainers.image.description="Jenkins SSH build agent with Java and Node.js LTS" \
